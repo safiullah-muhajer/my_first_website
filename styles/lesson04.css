@@ -81,15 +81,6 @@ nav a {
     }
 }
 
-/* .content-item {
-    transition: transform .5s ease-in-out, box-shadow .3s ease;
-}
-
-.content-item:hover {
-    transform: scale(1.05);
-    box-shadow: 0 14px 10px rgba(0, 128, 0, 0.5);
-} */
-
 footer {
     background-color: rgb(9, 3, 68);
     color: white;
