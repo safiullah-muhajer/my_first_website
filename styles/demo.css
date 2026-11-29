@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 12px;
+    background: #ffffd5;
+    color: #222;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+}
+
+.page {
+    display: flex;
+    justify-content: center;
+}
+
+.application-form {
+    width: 100%;
+    max-width: 700px;
+    padding: 10px 11px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #fff;
+}
+
+h1 {
+    margin: 4px 0 10px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.note {
+    margin: 0 0 8px;
+    font-size: 8px;
+}
+
+.form-section {
+    min-width: 0;
+    margin: 0 0 6px;
+    padding: 5px 6px;
+    border: 1px dotted #f00;
+}
+
+h2,
+legend {
+    margin: 0 0 5px;
+    padding: 0;
+    font-size: 9px;
+    font-weight: bold;
+}
+
+.field-row {
+    display: flex;
+    align-items: center;
+    min-height: 28px;
+    gap: 5px;
+}
+
+.field-row label {
+    width: 68px;
+}
+
+.field-row > input,
+.field-row > select {
+    width: 115px;
+    max-width: 100%;
+    height: 14px;
+    padding: 0 2px;
+    font-size: 8px;
+}
+
+.choice-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.choice-list label,
+.check-section > label {
+    display: block;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: 10px;
+    height: 10px;
+    margin: 0 3px 0 0;
+    vertical-align: middle;
+}
+
+.check-section {
+    padding-top: 2px;
+}
+
+.check-section legend {
+    padding: 0 2px;
+}
+
+.check-section > label {
+    margin: 2px 0;
+}
+
+.essay-section > label {
+    display: block;
+    margin: 3px 0;
+}
+
+textarea {
+    display: block;
+    width: 75px;
+    height: 32px;
+    margin-bottom: 8px;
+    resize: vertical;
+    font-size: 8px;
+}
+
+input[type="file"] {
+    display: block;
+    width: 100%;
+    font-size: 8px;
+}
+
+button {
+    display: block;
+    margin: 8px auto 0;
+    padding: 4px 7px;
+    border: 0;
+    background: #f00;
+    color: #fff;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c00;
+}
