@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permission Application</title>
+    <link rel="stylesheet" href="styles/demo.css">
+</head>
+<body>
+    <main class="page">
+        <form class="application-form">
+            <h1>Application For Permission To Date My Daughter</h1>
+            <p class="note"><strong>Note:</strong> Form is to be completed at least 21 days prior to date</p>
+
+            <section class="form-section">
+                <h2>Personal Details</h2>
+                <div class="field-row">
+                    <label for="name">Name:</label>
+                    <input id="name" name="name" type="text" placeholder="Enter name here">
+                </div>
+                <div class="field-row">
+                    <label for="address">Address:</label>
+                    <input id="address" name="address" type="text" placeholder="Enter address here">
+                </div>
+                <div class="field-row">
+                    <label for="email">Email:</label>
+                    <input id="email" name="email" type="email" placeholder="Enter email here">
+                </div>
+                <div class="field-row">
+                    <label for="phone">Phone Number:</label>
+                    <input id="phone" name="phone" type="tel" placeholder="Enter 10 digit number">
+                </div>
+                <div class="field-row">
+                    <label for="iq">IQ:</label>
+                    <input id="iq" name="iq" type="number" placeholder="Enter IQ here">
+                </div>
+                <div class="field-row">
+                    <span>Gender:</span>
+                    <div class="choice-list">
+                        <label><input type="radio" name="gender" value="male" checked> Male</label>
+                        <label><input type="radio" name="gender" value="female" > Female</label>
+                    </div>
+                </div>
+                <div class="field-row">
+                    <label for="date">Date of Proposed Outing:</label>
+                    <input id="date" name="date" type="date">
+                </div>
+            </section>
+
+            <fieldset class="form-section check-section">
+                <legend>Check All That Apply</legend>
+                <label><input type="checkbox" name="tattoos"> I have tattoos and/or piercings</label>
+                <label><input type="checkbox" name="age"> I am more than 2 years older than my daughter</label>
+                <label><input type="checkbox" name="vehicle"> I am a panel van or V8 ute</label>
+                <label><input type="checkbox" name="employment" checked> I work full-time</label>
+                <label><input type="checkbox" name="parents" checked> My parents are rich</label>
+                <label><input type="checkbox" name="location" checked> Is the date at a well lit public location</label>
+            </fieldset>
+
+            <section class="form-section">
+                <div class="field-row">
+                    <label for="politics">Political Persuasion:</label>
+                    <select id="politics" name="politics">
+                        <option>Left Wing</option>
+                        <option>Conservative</option>
+                        <option>Right Wing</option>
+                        <option>Nazi</option>
+                    </select>
+                </div>
+                <div class="field-row">
+                    <label for="education">Education Level Completed:</label>
+                    <select id="education" name="education">
+                        <option>University</option>
+                        <option>College</option>
+                        <option>High School</option>
+                        <option>None</option>
+                    </select>
+                </div>
+            </section>
+
+            <section class="form-section essay-section">
+                <h2>Essay Section</h2>
+                <label for="essay">Please upload contact details for 2 references</label>
+                <textarea id="essay" name="essay" placeholder="Enter Text Here"></textarea>
+                <label for="documents">Upload Police Clearance Certificate, Bank Statement and Medical Certificates here:</label>
+                <input id="documents" name="documents" type="file">
+            </section>
+
+            <button type="submit">Send Your Application</button>
+        </form>
+    </main>
+</body>
+</html>

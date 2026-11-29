@@ -1,0 +1,169 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/deneme.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div id="header-container">
+            <img src="tagImage.jpg" alt="Logo" width="100" height="100">
+
+            </div>
+            <div class="header-text">
+                <h1>CampusTech</h1>
+                <p>Teknoloji Tekinilkeri Portali</p>
+            </div>
+        </div>
+        <div class="description">
+            <p> Universitye Bilgisayar Bilimleri Bolumu</p>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">Anasayfa</a></li>
+            <li><a href="#yaklasan-etkinlikler">Etkinlikler</a></li>
+            <li><a href="#etkinlik-basvuru-formu">Basvurular</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+    </nav>
+    <main>
+
+        <div id="left-sidebar">
+
+            <div id="kategoriler"> 
+                <h2>Kategoriler</h2>
+                <ul>
+                    <li><a href="index.html">Yapay Zeka</a></li>
+                    <li><a href="about.html">Web Tasarimi</a></li>
+                    <li><a href="contact.html">Siber Guvenlik</a></li>
+                </ul>
+            </div>
+
+            <div id="duyurular"> 
+                <div> <h2>Duyurular</h2> </div>
+
+                <div> <p>Enkinlik basvurular basladi.</p>
+                <p class="altPa">8 kasim 2026</p> </div>
+
+                <div> <p>Yapay Zeka Atolyesi icin kontenjan sinirlidir.</p>
+                <p class="altPa">10 kasim 2026</p> </div>
+
+                
+                <div> <p>Tum etkinlikler sertifikalidir.</p>
+                <p class="altPa">12 kasim 2026</p> </div>
+            </div>
+        </div>
+
+        <div id="right-sidebar">
+
+            <div id="etkinlik">
+
+                <h2 id="yaklasan-etkinlikler">Yaklasan Etkinlikler</h2>
+
+                <div id="section">
+
+                <section class="right-side">
+                    <div id="act"> AI </div>
+                    <h3>Yapay Zeka Atolyesi</h3>
+                    <p>13 Mayis 2026</p>
+                    <p>Temel yapay zeka kavramlari ve uygulamali model gelistirmeyi kesfmedin.<br><br><br> <br> <br></p>
+                    <button class="detayButton">Detaylar</button>
+                </section>
+
+                <section class="right-side">
+                    <div class="img"><img src="tagImage.jpg" alt="Etkinlik 1" width="40px"></div>
+                    <h3>Modern Web Tasarimi</h3>
+                    <p>19 Augustus 2026</p>
+                    <p>HTML5 ve CSS3 ile modern ve uyumlu web arayuzleri gelistirin.</p>
+                    <button class="detayButton">Detaylar</button>
+
+                </section>
+
+                <section class="right-side">
+                    <div class="img"><img src="lock.jpg" alt="Etkinlik 2" width="40px"></div>
+                    <h3>Siber Guvenlik 101</h3>
+                    <p>25 Aralik 2026</p>
+                    <p>Siber tehditler ve guvenlik enkazlarini ogrenin.</p>
+                    <button class="detayButton">Detaylar</button>
+                </section>
+                </div>
+
+            </div>
+            <div id="botpart">
+                <h2 id="etkinlik-basvuru-formu">Etkinlik Basvure Formu</h2>
+                <div id="inputlar">
+
+                    <div id="adSoyad">
+                        <div class="adSoy">
+                            <label class="label" for="name">Ad Soyad</label>
+                            <input type="text" id="name" name="name" placeholder="Ad ve Soyadinize giriniz.">
+                        </div>
+
+                        <div class="adSoy"> 
+                            <label class="label" for="mail">E-posta</label>
+                            <input type="email" id="mail" name="email" placeholder="E-posta adresinizi giriniz.">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="label" for="sinif">Sinif</label>
+                        <select id="sinif" name="sinif">
+                            <option value="turkey">Sinifinizi Secin</option>
+                            <option value="1.sinif">1. Sinif</option>
+                            <option value="2.sinif">2. Sinif</option>
+                            <option value="3.sinif">3. Sinif</option>
+                        </select>
+                    </div>
+
+                    <div id="gapId">
+                        <p class="label">Katilmak istediğiniz etkinlik:</p>
+                        
+                        <div id="radios"> 
+
+                            <div class="yap">
+                                <input type="radio" id="yapay" name="etkinlik" value="yapay">
+                                <label class="margin" for="yapay">Yapay Zeka Atolyesi</label>
+                            </div>
+
+                            <div class="yap">
+                                <input type="radio" id="web" name="etkinlik" value="web">
+                                <label class="margin" for="web">Modern Web Tasarimi</label>
+                            </div>
+
+                            <div class="yap">
+                                <input type="radio" id="siber" name="etkinlik" value="siber" checked>
+                                <label class="margin" for="siber">Siber Guvenlik 101</label>
+                            </div>
+                        </div>
+
+                    
+                        <div id="sonId"> 
+                            <div class="horizontal">
+                                <input type="checkbox" id="kabul" name="kabul" value="kabul">
+                                <label class="marginLast" for="kabul">Etkinlik katilim kosullarini okudum ve kabul ediyorum.</label>
+                            </div>
+                            <div class="buttonContainer">
+                                <button class="detayButton">Basvuru Gonder</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                
+            </div>
+
+        </div>
+    </main>
+
+    <footer id="iletisim">
+        <p>&copy; 2026 CampusTech | Iletisim: campustech@universite.edu.tr.</p>
+    </footer>
+      
+    
+    </body>
+</html> 
