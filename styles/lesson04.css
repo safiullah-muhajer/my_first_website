@@ -39,9 +39,8 @@ nav a {
     gap: 20px;
     flex-wrap: wrap;
     padding: 25px;
-    animation: appear01 2s;
+    animation: appear01 2s;   
 }
-
 
 .content-item {
     flex: 1;
@@ -50,6 +49,12 @@ nav a {
     background-color: whitesmoke;
     border: 1px solid gray;
     border-radius: 8px;
+    transition: transform 0.5s ease-in-out, box-shadow 0.8s ease-in-out;
+}
+
+.content-item:hover {
+    transform: scale(1.05);
+    box-shadow: 5px 5px 5px rgb(67, 216, 67);
 }
 
 @keyframes appear {
